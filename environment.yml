@@ -1,0 +1,11 @@
+# conda env for the SO-101: conda env create -f environment.yml
+# LeRobot itself is installed from a pinned git commit (see README step 2); this file only creates Python.
+name: lerobot
+channels: [conda-forge]
+dependencies:
+  - python=3.12
+  - ffmpeg
+  - pip
+  - pip:
+      - "lerobot[feetech] @ git+https://github.com/huggingface/lerobot.git@e595b790"
+      - opencv-python-headless
